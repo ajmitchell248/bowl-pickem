@@ -1,12 +1,11 @@
-
-<!doctype html>
+ <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#101010">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Bowl Pick’em">
+  <meta name="apple-mobile-web-app-title" content="Bowl Pick'em">
 
   <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
   <link rel="icon" href="icon-192.png">
@@ -23,175 +22,236 @@
       margin: 0;
       background: #101010;
       color: white;
-      font: 16px system-ui;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
       text-align: center;
     }
 
-    main {
-      padding: 24px;
-      width: 100%;
-      max-width: 420px;
-    }
-
-    img {
-      width: 160px;
-      border-radius: 30px;
+    .logo {
+      width: 110px;
+      height: 110px;
+      border-radius: 24px;
+      margin-bottom: 8px;
     }
 
     h1 {
+      font-size: 36px;
+      font-weight: 900;
       font-style: italic;
-      margin-bottom: 4px;
+      letter-spacing: -1.5px;
+      margin: 8px 0;
     }
 
     .subtitle {
       color: #d4af37;
-      font-size: 14px;
-      font-weight: 600;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 26px;
     }
 
-    .open-button {
+    .install-panel {
+      background: #1b1b1b;
+      border: 2px solid #d4af37;
+      border-radius: 16px;
+      padding: 22px 18px;
+    }
+
+    .step {
+      color: #d4af37;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin: 12px 0;
+    }
+
+    p {
+      color: #c5c5c5;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .button {
       display: block;
-      background: #d4af37;
-      color: #101010;
-      font-weight: 800;
-      padding: 16px;
+      width: 100%;
       border-radius: 10px;
+      padding: 17px 12px;
+      font-size: 16px;
+      font-weight: 900;
       text-decoration: none;
-      margin: 28px 0 12px;
+      cursor: pointer;
+      font-family: inherit;
     }
 
     .install-button {
-      display: block;
-      width: 100%;
-      background: transparent;
-      color: #d4af37;
-      border: 1px solid #d4af37;
-      border-radius: 10px;
-      padding: 15px;
-      font: inherit;
-      font-weight: 800;
-      cursor: pointer;
+      background: #d4af37;
+      color: #101010;
+      border: none;
+      margin: 18px 0;
     }
 
-    .install-note {
-      color: #bbb;
-      font-size: 12px;
-      line-height: 1.5;
-      margin: 12px 0 24px;
+    .open-button {
+      background: transparent;
+      color: #d4af37;
+      border: 2px solid #d4af37;
+      margin-top: 14px;
     }
 
     .instructions {
-      background: #1c1c1c;
-      border: 1px solid #444;
-      border-radius: 12px;
-      padding: 18px;
-      margin-top: 16px;
       text-align: left;
-      font-size: 14px;
-      line-height: 1.7;
+      background: #252525;
+      border-radius: 10px;
+      padding: 15px;
+      margin-top: 12px;
     }
 
     .instructions h3 {
-      color: #d4af37;
-      margin-top: 0;
+      color: white;
+      font-size: 15px;
+      margin: 0 0 8px;
     }
 
-    .instructions ol {
+    ol {
       padding-left: 22px;
+      color: #ddd;
+      font-size: 14px;
+      line-height: 1.8;
+      margin: 0;
     }
 
-    .instructions strong {
-      color: #d4af37;
+    .warning {
+      color: #e9c85e;
+      font-size: 13px;
+      font-weight: bold;
+      line-height: 1.5;
+      margin: 18px 0 0;
     }
 
-    small {
-      color: #bbb;
+    .enter-section {
+      margin-top: 24px;
     }
 
-    [hidden] {
-      display: none !important;
+    .footer {
+      color: #777;
+      font-size: 11px;
+      letter-spacing: 1px;
+      margin-top: 26px;
+    }
+
+    .installed .install-panel {
+      display: none;
+    }
+
+    .installed .open-button {
+      background: #d4af37;
+      color: #101010;
+    }
+
+    .installed .entry-caption {
+      display: none;
     }
   </style>
 </head>
 
 <body>
-  <main>
-    <img src="icon-192.png" alt="BP logo">
+
+  <main class="container">
+
+    <img class="logo" src="icon-192.png" alt="BP Logo">
 
     <h1>BOWL PICK’EM</h1>
 
-    <p class="subtitle">
+    <div class="subtitle">
       AGAINST THE CROWD • 2026–27
-    </p>
+    </div>
 
-    <a class="open-button"
-       href="https://script.google.com/macros/s/AKfycbyZjBja_XHRluc0etepVgJI4ebTkgp0a9SobN5wODasYj_jxHEW1I95wmW5chwHpKVgzA/exec">
-      OPEN BOWL PICK’EM
-    </a>
+    <section class="install-panel">
 
-    <div id="installSection">
+      <div class="step">STEP 1 — RECOMMENDED</div>
 
-      <button class="install-button"
-              id="installButton"
-              type="button"
-              aria-expanded="false"
-              aria-controls="instructions">
-        ＋ ADD TO HOME SCREEN
-      </button>
+      <h2>INSTALL THE APP</h2>
 
-      <p class="install-note">
-        Install from this page before opening Bowl Pick’em
-        to get the official black and gold BP icon.
+      <p>
+        Add Bowl Pick’em to your phone's home screen
+        for quick access throughout bowl season.
       </p>
 
-      <div class="instructions" id="instructions" hidden>
+      <button class="button install-button"
+              id="installButton">
+        + ADD TO HOME SCREEN
+      </button>
 
-        <h3>Install Bowl Pick’em</h3>
+      <div id="instructions">
 
-        <p>
-          Add the official BP icon to your phone
-          for quick access all bowl season!
-        </p>
+        <div class="instructions">
+          <h3>📱 iPhone / iPad</h3>
+          <ol>
+            <li>Open this page in Safari.</li>
+            <li>Tap the Share button.</li>
+            <li>Select Add to Home Screen.</li>
+            <li>Tap Add.</li>
+          </ol>
+        </div>
 
-        <strong>iPhone / iPad</strong>
-
-        <ol>
-          <li>Open this page in Safari.</li>
-          <li>Tap the Share button (square with an upward arrow).</li>
-          <li>Select Add to Home Screen.</li>
-          <li>Tap Add.</li>
-        </ol>
-
-        <strong>Android</strong>
-
-        <ol>
-          <li>Open this page in Google Chrome.</li>
-          <li>Tap the three-dot menu.</li>
-          <li>Select Add to Home screen or Install app.</li>
-          <li>Confirm by tapping Add or Install.</li>
-        </ol>
-
-        <p>
-          <strong>Important:</strong> Install from this page,
-          not from the Bowl Pick’em login page,
-          to get the correct BP icon.
-        </p>
-
-        <p>No app store download or Google account required.</p>
+        <div class="instructions">
+          <h3>📱 Android</h3>
+          <ol>
+            <li>Open this page in Chrome.</li>
+            <li>Tap the three-dot menu.</li>
+            <li>Select Add to Home Screen or Install App.</li>
+            <li>Confirm installation.</li>
+          </ol>
+        </div>
 
       </div>
 
-    </div>
+      <div class="warning">
+        IMPORTANT: Add to your home screen from THIS
+        page before opening the pool to get the official
+        black and gold BP icon.
+      </div>
 
-    <small>My Picks · Leaderboard · Bowl Results</small>
+    </section>
+
+    <section class="enter-section">
+
+      <div class="entry-caption">
+        <div class="step">STEP 2 — ENTER THE POOL</div>
+
+        <p>
+          Already installed or using a computer?
+          Enter the pool below.
+        </p>
+      </div>
+
+      <a class="button open-button"
+         href="https://script.google.com/macros/s/AKfycbyZjBja_XHRluc0etepVgJI4ebTkgp0a9SobN5wODasYj_jxHEW1I95wmW5chwHpKVgzA/exec">
+        OPEN BOWL PICK’EM
+      </a>
+
+    </section>
+
+    <div class="footer">
+      8TH ANNUAL BOWL POOL • 2026–27
+    </div>
 
   </main>
 
   <script>
-    let deferredPrompt = null;
+    let installPrompt = null;
 
     const installButton =
       document.getElementById('installButton');
@@ -199,56 +259,43 @@
     const instructions =
       document.getElementById('instructions');
 
-    const installSection =
-      document.getElementById('installSection');
+    function checkInstalled() {
+      if (
+        window.matchMedia('(display-mode: standalone)').matches ||
+        window.navigator.standalone === true
+      ) {
+        document.body.classList.add('installed');
+      }
+    }
 
-    window.addEventListener('beforeinstallprompt', (event) => {
+    checkInstalled();
+
+    window.addEventListener('beforeinstallprompt', event => {
       event.preventDefault();
-      deferredPrompt = event;
+      installPrompt = event;
     });
 
     installButton.addEventListener('click', async () => {
+      if (installPrompt) {
+        await installPrompt.prompt();
+        const choice = await installPrompt.userChoice;
+        installPrompt = null;
 
-      if (deferredPrompt) {
-        const prompt = deferredPrompt;
-        deferredPrompt = null;
-
-        try {
-          await prompt.prompt();
-          const choice = await prompt.userChoice;
-
-          if (choice.outcome === 'accepted') {
-            installSection.hidden = true;
-            return;
-          }
-        } catch (error) {
-          // Fall back to manual installation instructions.
+        if (choice.outcome === 'accepted') {
+          installButton.textContent = 'INSTALLATION ACCEPTED';
         }
+      } else {
+        instructions.scrollIntoView({
+          behavior: 'smooth',
+          block: 'center'
+        });
       }
-
-      instructions.hidden = !instructions.hidden;
-
-      installButton.setAttribute(
-        'aria-expanded',
-        String(!instructions.hidden)
-      );
-
-      installButton.textContent = instructions.hidden
-        ? '＋ ADD TO HOME SCREEN'
-        : '− HIDE INSTALLATION INSTRUCTIONS';
     });
 
     window.addEventListener('appinstalled', () => {
-      installSection.hidden = true;
-      deferredPrompt = null;
+      installButton.textContent = '✓ APP INSTALLED';
+      installButton.disabled = true;
     });
-
-    if (
-      window.matchMedia('(display-mode: standalone)').matches ||
-      window.navigator.standalone === true
-    ) {
-      installSection.hidden = true;
-    }
   </script>
 
 </body>
